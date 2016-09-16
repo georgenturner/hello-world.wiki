@@ -1,0 +1,6 @@
+Welcome to the hello-world wiki!
+
+text[^1]
+
+[^1]: this is the footnote
+
